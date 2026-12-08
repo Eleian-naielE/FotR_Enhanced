@@ -12172,16 +12172,16 @@
 		<Crouch_Animation_Speed> .537 </Crouch_Animation_Speed>
 
 		<Mass>1.0</Mass>
-		<Max_Speed>1.1</Max_Speed>
-		<OverrideAcceleration> 1.1 </OverrideAcceleration>
-		<OverrideDeceleration> 1.1 </OverrideDeceleration>
+		<Max_Speed>1.2</Max_Speed>
+		<OverrideAcceleration> 1.2 </OverrideAcceleration>
+		<OverrideDeceleration> 1.2 </OverrideDeceleration>
 		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
 
 		<Armor_Type> ArmourG_Infantry </Armor_Type>
 		<Tactical_Health>40</Tactical_Health>
 		<Surface_Type_Cover_Damage_Shield>.25</Surface_Type_Cover_Damage_Shield>
 
-		<Damage>8</Damage>
+		<Damage>1</Damage>
 		<AI_Combat_Power>10</AI_Combat_Power>
 		<Affiliation/>
 		<Political_Control>0</Political_Control>
@@ -12197,7 +12197,11 @@
 
 		<Tactical_Bribe_Cost>100</Tactical_Bribe_Cost>
 		<GalacticBehavior> SELECTABLE </GalacticBehavior>
-		<LandBehavior>SELECTABLE, ABILITY_COUNTDOWN, SURFACE_FX,LAND_TEAM_INFANTRY_LOCOMOTOR, WEAPON, STUNNABLE, REVEAL,HIDE_WHEN_FOGGED,DAMAGE_TRACKING, IDLE</LandBehavior>
+		<LandBehavior>
+            SELECTABLE, ABILITY_COUNTDOWN, SURFACE_FX,
+            LAND_TEAM_INFANTRY_LOCOMOTOR, WEAPON, STUNNABLE, 
+            REVEAL, HIDE_WHEN_FOGGED, DAMAGE_TRACKING, IDLE
+        </LandBehavior>
 
 		<!-- Grenade throw -->
 		<Projectile_Types>Proj_Light_Concussion_Grenade_Infantry</Projectile_Types>
@@ -12325,8 +12329,9 @@
 		<WaitsForFormationFormup>false</WaitsForFormationFormup>
 		<MinimumPushReturnDistance> 10 </MinimumPushReturnDistance>
 
-		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
-		<Sensor_Range>20</Sensor_Range>
+		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar> 
+		<Is_Visible_On_Enemy_Radar>No</Is_Visible_On_Enemy_Radar> <!-- Set No on the container -->
+        <Sensor_Range>20</Sensor_Range>
 
 		<Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
 
