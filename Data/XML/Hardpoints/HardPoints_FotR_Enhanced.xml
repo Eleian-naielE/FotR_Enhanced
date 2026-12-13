@@ -1429,4 +1429,15 @@
 		<Fire_Inaccuracy_Distance> AirSpeeder, 60.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> Structure, 10.0 </Fire_Inaccuracy_Distance>
 	</HardPoint>
+
+	<!-- Instant Action Land Target -->
+
+	<HardPoint Name="HP_InstantAction_Land_Marker_Dummy"> <!-- Change or remove it depending on the model -->
+		<Type> HARD_POINT_DUMMY_ART </Type>
+		<Is_Targetable>No</Is_Targetable>
+		<Is_Destroyable>No</Is_Destroyable>
+
+		<Collision_Mesh>MuzzleA_00</Collision_Mesh>
+		<Attachment_Bone>MuzzleA_00</Attachment_Bone>
+	</HardPoint>
 </HardPoints>
