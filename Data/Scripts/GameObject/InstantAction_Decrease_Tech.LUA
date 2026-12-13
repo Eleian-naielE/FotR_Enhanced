@@ -20,16 +20,24 @@ function State_Init(message)
 			end
 			GlobalValue.Set("CURRENT_ERA", era+1)
 			Story_Event("AI_NOTIF_IA_ERA_" .. tostring(era+1))
-		elseif game_mode == "Land" then -- for ground
-			if not ModContentLoader then
-                ModContentLoader = require("eawx-std/ModContentLoader")
-            end
-            local CONSTANTS = ModContentLoader.get("GameConstants")
-            local next_tech
+		elseif game_mode == "Land" then -- for land
+			local CONSTANTS = require("eawx-mod-fotr/GameConstants")
+			local display_tech
             for _, faction in pairs(CONSTANTS.ALL_FACTIONS_NOT_NEUTRAL) do
-                local current_level = faction.Get_Tech_Level()
-                local level = current_level + 1
-                faction.Set_Tech_Level(level)
+				local player = Find_Player(faction)
+				local tech = player.Get_Tech_Level()
+				tech = tech - 1
+				display_tech = tech
+				if faction == "REBEL" then -- Rebel goes from tech 0-4 ; for display purpose
+					if tech == -1 then
+						tech = 4
+					end
+					display_tech = tech + 1
+				elseif tech == 0 then
+					tech = 5
+					display_tech = tech
+				end
+                player.Set_Tech_Level(tech)
             end
 			Story_Event("AI_NOTIF_IA_TECH_" .. tostring(display_tech))
 		end
