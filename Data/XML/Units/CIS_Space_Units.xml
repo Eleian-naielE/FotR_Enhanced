@@ -4319,7 +4319,7 @@
 		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
 		TEXT_TOOLTIP_CAPABILITY_ORBITAL_BOMBARDMENT
 		</Encyclopedia_Text>
-		<Icon_Name>I_BUTTON_RECUSANT_DREADNOUGHT.tga</Icon_Name>
+		<Icon_Name>I_BUTTON_RECUSANT_DREADNOUGHT_AUREBESH.tga</Icon_Name>
 
 		<Space_Model_Name>Recusant-class_dreadnaught.alo</Space_Model_Name>
 		<No_Colorization_Color/>
@@ -4763,11 +4763,10 @@
 
 	<SpaceUnit Name="Providence_Dreadnought">
 		<Variant_Of_Existing_Type>Template_Providence_Dreadnought</Variant_Of_Existing_Type>
+		<Icon_Name>I_BUTTON_PROVIDENCE_DREADNOUGHT_AUREBESH.tga</Icon_Name>
 
 		<Affiliation>Rebel, Commerce_Guild, Trade_Federation</Affiliation>
 		<Tech_Level>0</Tech_Level>
-		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
-		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
 		<Build_Initially_Locked>Yes</Build_Initially_Locked>
 
