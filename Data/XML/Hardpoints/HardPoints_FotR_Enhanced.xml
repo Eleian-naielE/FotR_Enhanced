@@ -2083,7 +2083,7 @@
 		<Fire_Range_Distance>275.0</Fire_Range_Distance>
 		<Fire_When_In_Normal_Attack_Mode>Yes</Fire_When_In_Normal_Attack_Mode>
 		<Fire_When_In_Rocket_Attack_Mode>No</Fire_When_In_Rocket_Attack_Mode>
-		<Fire_SFXEvent/>
+		<Fire_SFXEvent/> <!-- intentional -->
 		
 		<Fire_Inaccuracy_Distance> Infantry, 10.0 </Fire_Inaccuracy_Distance>
 		<Fire_Inaccuracy_Distance> InfantryHero, 10.0 </Fire_Inaccuracy_Distance>
