@@ -1382,6 +1382,20 @@
 
 	<GroundVehicle Name="Republic_TX130S">
 		<Variant_Of_Existing_Type>TX130S</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_TX130S 
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
+		TEXT_TOOLTIP_TX130S_HEALTH 
+		TEXT_TOOLTIP_TX130S_SHIELD 
+		TEXT_TOOLTIP_TX130S_MOVE 
+		TEXT_TOOLTIP_TX130S_WEAP1 
+		TEXT_TOOLTIP_TX130S_WEAP2
+		TEXT_TOOLTIP_TX130S_WEAP3
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_TRANSPORT
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_TX130S_AUREBESH.tga</Icon_Name>
+
 		<Affiliation>Empire</Affiliation>
 
 		<CategoryMask> Vehicle | AntiVehicle | Clone </CategoryMask>
@@ -1394,8 +1408,6 @@
 		<Garrison_Bone_Names>ROOT</Garrison_Bone_Names>
 		<Garrison_Exit_Dist>50</Garrison_Exit_Dist>
 		<Garrison_Enter_Dist>50</Garrison_Enter_Dist>
-		<Garrison_Radius>50</Garrison_Radius>
-		<Num_Garrison_Guns>0</Num_Garrison_Guns>
 
 		<SFXEvent_Select>Unit_Select_Clone_Operator</SFXEvent_Select>
 		<SFXEvent_Move>Unit_Move_Clone_Operator</SFXEvent_Move>
@@ -1423,8 +1435,10 @@
 		TEXT_TOOLTIP_TX130S_WEAP1 
 		TEXT_TOOLTIP_TX130S_WEAP2 
 		TEXT_TOOLTIP_TX130S_WEAP3
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_TRANSPORT
 		</Encyclopedia_Text>
-		<Icon_Name>i_button_TX130S.tga</Icon_Name>
+		<Icon_Name>I_BUTTON_TX130S_AUREBESH.tga</Icon_Name>
 
 		<Damage>40</Damage>
 
@@ -1480,6 +1494,7 @@
 
 	<GroundVehicle Name="Republic_TX130T">
 		<Variant_Of_Existing_Type>TX130T</Variant_Of_Existing_Type>
+		<Icon_Name>I_BUTTON_TX130T_AUREBESH.tga</Icon_Name>
 		<Affiliation>Empire</Affiliation>
 
 		<CategoryMask> Vehicle | AntiVehicle | Clone </CategoryMask>
@@ -1513,7 +1528,7 @@
 		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
 		TEXT_TOOLTIP_CAPABILITY_TRANSPORT
 		</Encyclopedia_Text>
-		<Icon_Name>i_button_TX130T.tga</Icon_Name>
+		<Icon_Name>I_BUTTON_TX130T_AUREBESH.tga</Icon_Name>
 
 		<Damage>40</Damage>
 
