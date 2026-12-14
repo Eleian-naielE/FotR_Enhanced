@@ -6,13 +6,11 @@
 	
 	<DummyStructure Name="Extra_Clone_Slot">
 		<Variant_Of_Existing_Type>Template_Research_Dummy</Variant_Of_Existing_Type>
-		<GUI_Row> 1 </GUI_Row>
 
 		<Population_Value>0</Population_Value>
 		<Build_Cost_Credits>2000</Build_Cost_Credits>
 		<Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
 		<Build_Time_Seconds>50</Build_Time_Seconds>
-		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<AI_Combat_Power>10000</AI_Combat_Power>
 
 		<Text_ID>TEXT_HERO_OPEN_REPUBLIC_CLONE</Text_ID>
@@ -25,20 +23,17 @@
 		<Encyclopedia_Text> 
 		TEXT_TOOLTIP_OPEN_NR_ADMIRAL
 		</Encyclopedia_Text>
-		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_STORYEVENT</Encyclopedia_Unit_Class>
-
+		
 		<Required_Special_Structures>AI_Category_Dummy | Story_Category_Dummy</Required_Special_Structures>
 	</DummyStructure>
 	
 	<DummyStructure Name="View_Clones">
 		<Variant_Of_Existing_Type>Template_Research_Dummy</Variant_Of_Existing_Type>
-		<GUI_Row> 1 </GUI_Row>
-
+		
 		<Population_Value>0</Population_Value>
 		<Build_Cost_Credits>1</Build_Cost_Credits>
 		<Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
 		<Build_Time_Seconds>1</Build_Time_Seconds>
-		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<AI_Combat_Power>10000</AI_Combat_Power>
 
 		<CategoryMask>Wall</CategoryMask>
@@ -54,19 +49,15 @@
 		<Encyclopedia_Text> 
 		TEXT_TOOLTIP_VIEW_NR_ADMIRAL
 		</Encyclopedia_Text>
-		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_STORYEVENT</Encyclopedia_Unit_Class>
-
+		
 		<Required_Special_Structures>AI_Category_Dummy | Story_Category_Dummy</Required_Special_Structures>
 	</DummyStructure>
 	
 	<DummyStructure Name="Random_Clone_Assign">
 		<Variant_Of_Existing_Type>Template_Assign</Variant_Of_Existing_Type>
-		<GUI_Row> 0 </GUI_Row>
-
+		
 		<Text_ID>TEXT_UNIT_RANDOM_ADMIRAL</Text_ID>
 		<Icon_Name>I_BUTTON_UNKNOWN.tga</Icon_Name>
-
-		<CategoryMask>Upgrade</CategoryMask>
 
 		<Encyclopedia_Text> 
 		TEXT_TOOLTIP_ASSIGN_RANDOM_ADMIRAL
@@ -1373,8 +1364,6 @@
 
 		<AI_Combat_Power>39</AI_Combat_Power>
 
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
-
 		<Starting_Spawned_Units_Tech_0>Clone_Airborne_Trooper_Heavy_Squad, 1</Starting_Spawned_Units_Tech_0>
 		<Starting_Spawned_Units_Tech_0>Clone_Airborne_Trooper_Assault_Squad, 1</Starting_Spawned_Units_Tech_0>
 		<Starting_Spawned_Units_Tech_0>Clone_Airborne_Trooper_Weap_Squad, 1</Starting_Spawned_Units_Tech_0>
@@ -2225,10 +2214,8 @@
 		<Required_Orbiting_Units>Nu_Shuttle_Landing_Craft_Bacara2</Required_Orbiting_Units>
 		<Required_Special_Structures>AI_Category_Dummy | Story_Category_Dummy, Empire_Office</Required_Special_Structures>
 
-		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 
 		<Build_Cost_Credits>1</Build_Cost_Credits>
-		<Build_Time_Seconds>10</Build_Time_Seconds>
 	</DummyStructure>
 
 
@@ -3615,16 +3602,12 @@
 		<Tactical_Health>135</Tactical_Health>
 
 		<Max_Speed>0.9</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
 		<OverrideAcceleration> 0.9 </OverrideAcceleration>
 		<OverrideDeceleration> 0.9 </OverrideDeceleration>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
 
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
 
-		<Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
 		<Targeting_Max_Attack_Distance>350.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>HP_Hero_Clone_Rifle</HardPoints>
@@ -3672,13 +3655,10 @@
 				RB_CommandCenter_Death_Clone,
 				CIS_Local_Government_Death_Clone,
 		</Presence_Induced_Animations>
-		<Presence_Range>150.0</Presence_Range>
 
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>33</AI_Combat_Power>
-
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
 
 		<Starting_Spawned_Units_Tech_0>Clonetrooper_Phase_One_Company, 1</Starting_Spawned_Units_Tech_0>
 
@@ -3789,16 +3769,12 @@
 		<Tactical_Health>145</Tactical_Health>
 
 		<Max_Speed>1.1</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
 		<OverrideAcceleration> 1.1 </OverrideAcceleration>
 		<OverrideDeceleration> 1.1 </OverrideDeceleration>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
 
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
 
-		<Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
 		<Targeting_Max_Attack_Distance>350.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>HP_Hero_Clone_Rifle</HardPoints>
@@ -3846,13 +3822,10 @@
 				RB_CommandCenter_Death_Clone,
 				CIS_Local_Government_Death_Clone,
 		</Presence_Induced_Animations>
-		<Presence_Range>150.0</Presence_Range>
 
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>35</AI_Combat_Power>
-
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
 
 		<Starting_Spawned_Units_Tech_0>Clonetrooper_Phase_Two_Company, 1</Starting_Spawned_Units_Tech_0>
 
@@ -4065,22 +4038,17 @@
 		<Primary_Locomotor_Name>WALK_LOCOMOTOR</Primary_Locomotor_Name>
 		<Secondary_Locomotor_Name>JETPACK_LOCOMOTOR</Secondary_Locomotor_Name>
 
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
 		<Movement_Animation_Speed> 0.8 </Movement_Animation_Speed>
+		
 		<Max_Speed> 1 </Max_Speed>
 		<Alternate_Max_Speed> 2.5 </Alternate_Max_Speed>
-		<Max_Rate_Of_Turn> 20.0 </Max_Rate_Of_Turn>
 		<Alternate_Max_Rate_Of_Turn> 6.0 </Alternate_Max_Rate_Of_Turn>
 		<Min_Speed> .1 </Min_Speed>
-		<OverrideAcceleration> 1.0 </OverrideAcceleration>
-		<OverrideDeceleration> 1.0 </OverrideDeceleration>
 		<Max_Lift> .6 </Max_Lift>
 
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
 
-		<Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
 		<Targeting_Max_Attack_Distance>350.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>HP_Hero_Clone_Rifle</HardPoints>
@@ -4130,14 +4098,12 @@
 				RB_CommandCenter_Death_Clone,
 				CIS_Local_Government_Death_Clone,
 		</Presence_Induced_Animations>
-		<Presence_Range>150.0</Presence_Range>
-
+		
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>33</AI_Combat_Power>
 
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
-
+		
 		<Starting_Spawned_Units_Tech_0>Clonetrooper_Phase_One_Company, 1</Starting_Spawned_Units_Tech_0>
 
 		<Lua_Script>ObjectScript_SensorPing</Lua_Script>
@@ -4260,18 +4226,16 @@
 		<Primary_Locomotor_Name>WALK_LOCOMOTOR</Primary_Locomotor_Name>
 		<Secondary_Locomotor_Name>JETPACK_LOCOMOTOR</Secondary_Locomotor_Name>
 
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
 		<Movement_Animation_Speed> 0.8 </Movement_Animation_Speed>
+		
 		<Max_Speed> 1.2 </Max_Speed>
 		<Alternate_Max_Speed> 2.5 </Alternate_Max_Speed>
-		<Max_Rate_Of_Turn> 20.0 </Max_Rate_Of_Turn>
 		<Alternate_Max_Rate_Of_Turn> 6.0 </Alternate_Max_Rate_Of_Turn>
 		<Min_Speed> .1 </Min_Speed>
 		<OverrideAcceleration> 1.2 </OverrideAcceleration>
 		<OverrideDeceleration> 1.2 </OverrideDeceleration>
 		<Max_Lift> .6 </Max_Lift>
 
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
 
@@ -4325,13 +4289,10 @@
 				RB_CommandCenter_Death_Clone,
 				CIS_Local_Government_Death_Clone,
 		</Presence_Induced_Animations>
-		<Presence_Range>150.0</Presence_Range>
 
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>34</AI_Combat_Power>
-
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
 
 		<Starting_Spawned_Units_Tech_0>Clonetrooper_Phase_Two_Company, 1</Starting_Spawned_Units_Tech_0>
 
@@ -4555,16 +4516,12 @@
 		<Tactical_Health>150</Tactical_Health>
 
 		<Max_Speed>1.1</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
 		<OverrideAcceleration> 1.1 </OverrideAcceleration>
 		<OverrideDeceleration> 1.1 </OverrideDeceleration>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
-
-		<Scale_Factor>1.1</Scale_Factor>
+		
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
 
-		<Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
 		<Targeting_Max_Attack_Distance>250.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>HP_Hero_Clone_Carbine</HardPoints>
@@ -4612,14 +4569,12 @@
 				RB_CommandCenter_Death_Clone,
 				CIS_Local_Government_Death_Clone,
 		</Presence_Induced_Animations>
-		<Presence_Range>150.0</Presence_Range>
-
+		
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>55</AI_Combat_Power>
 
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
-
+		
 		<Starting_Spawned_Units_Tech_0>Clonetrooper_Phase_One_Company, 1</Starting_Spawned_Units_Tech_0>
 
 
@@ -4751,22 +4706,19 @@
 		<Primary_Locomotor_Name>WALK_LOCOMOTOR</Primary_Locomotor_Name>
 		<Secondary_Locomotor_Name>JETPACK_LOCOMOTOR</Secondary_Locomotor_Name>
 
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
 		<Movement_Animation_Speed> 0.8 </Movement_Animation_Speed>
+		
 		<Max_Speed> 1.3 </Max_Speed>
 		<Alternate_Max_Speed> 2.5 </Alternate_Max_Speed>
-		<Max_Rate_Of_Turn> 20.0 </Max_Rate_Of_Turn>
 		<Alternate_Max_Rate_Of_Turn> 6.0 </Alternate_Max_Rate_Of_Turn>
 		<Min_Speed> .1 </Min_Speed>
 		<OverrideAcceleration> 1.3 </OverrideAcceleration>
 		<OverrideDeceleration> 1.3 </OverrideDeceleration>
 		<Max_Lift> .6 </Max_Lift>
 
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
 
-		<Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
 		<Targeting_Max_Attack_Distance>250.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>HP_Hero_Clone_Carbine</HardPoints>
@@ -4816,13 +4768,10 @@
 				RB_CommandCenter_Death_Clone,
 				CIS_Local_Government_Death_Clone,
 		</Presence_Induced_Animations>
-		<Presence_Range>150.0</Presence_Range>
 
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>56</AI_Combat_Power>
-
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
 
 		<Starting_Spawned_Units_Tech_0>Wolfpack_Phase_Two_Team_Deployed, 2</Starting_Spawned_Units_Tech_0>
 
@@ -5058,16 +5007,12 @@
 		<Tactical_Health>180</Tactical_Health>
 
 		<Max_Speed>1.1</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
 		<OverrideAcceleration> 1.1 </OverrideAcceleration>
 		<OverrideDeceleration> 1.1 </OverrideDeceleration>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
 
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
 
-		<Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
 		<Targeting_Max_Attack_Distance>375.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>HP_Hero_Clone_Sniper, HP_Hero_Wrist_Blaster_Red</HardPoints>
@@ -5107,13 +5052,10 @@
 				RB_CommandCenter_Death_Clone,
 				CIS_Local_Government_Death_Clone,
 		</Presence_Induced_Animations>
-		<Presence_Range>150.0</Presence_Range>
 
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>64</AI_Combat_Power>
-
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
 
 		<Starting_Spawned_Units_Tech_0>Clonetrooper_Phase_One_Company, 1</Starting_Spawned_Units_Tech_0>
 
@@ -5231,11 +5173,8 @@
 		<Tactical_Health>120</Tactical_Health>
 		<Armor_Type> ArmourG_Hero </Armor_Type>
 
-		<Max_Speed>4.0</Max_Speed>
 		<Max_Rate_Of_Turn>7.5</Max_Rate_Of_Turn>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
 
-		<Affiliation>Empire</Affiliation>
 		<Property_Flags>GTSImmune</Property_Flags>
 		<CategoryMask>VehicleHero | AntiInfantry | Clone</CategoryMask>
 
@@ -5491,17 +5430,9 @@
 
 		<Tactical_Health>135</Tactical_Health>
 
-		<Max_Speed>1.0</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
-		<OverrideAcceleration> 1.0 </OverrideAcceleration>
-		<OverrideDeceleration> 1.0 </OverrideDeceleration>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
-
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiVehicle | Clone</CategoryMask>
 
-		<Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
 		<Targeting_Max_Attack_Distance>275.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>HP_Hero_Rail_Detonator</HardPoints>
@@ -5668,12 +5599,9 @@
 		<Tactical_Health>145</Tactical_Health>
 
 		<Max_Speed>1.2</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
 		<OverrideAcceleration> 1.2 </OverrideAcceleration>
 		<OverrideDeceleration> 1.2 </OverrideDeceleration>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
 
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
 
@@ -5704,8 +5632,6 @@
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>40</AI_Combat_Power>
-
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
 
 		<Starting_Spawned_Units_Tech_0>Clonetrooper_Phase_Two_Company, 1</Starting_Spawned_Units_Tech_0>
 
@@ -5970,12 +5896,9 @@
 		<Tactical_Health>135</Tactical_Health>
 
 		<Max_Speed>1.2</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
 		<OverrideAcceleration> 1.2 </OverrideAcceleration>
 		<OverrideDeceleration> 1.2 </OverrideDeceleration>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
 
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
 
@@ -6027,13 +5950,10 @@
 				RB_CommandCenter_Death_Clone,
 				CIS_Local_Government_Death_Clone,
 		</Presence_Induced_Animations>
-		<Presence_Range>150.0</Presence_Range>
 
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>36</AI_Combat_Power>
-
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
 
 		<Starting_Spawned_Units_Tech_0>Clonetrooper_Phase_Two_Company, 1</Starting_Spawned_Units_Tech_0>
 
@@ -6212,12 +6132,9 @@
 		<Tactical_Health>140</Tactical_Health>
 
 		<Max_Speed>1.1</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
 		<OverrideAcceleration> 1.1 </OverrideAcceleration>
 		<OverrideDeceleration> 1.1 </OverrideDeceleration>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
 
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
 
@@ -6268,13 +6185,10 @@
 				RB_CommandCenter_Death_Clone,
 				CIS_Local_Government_Death_Clone,
 		</Presence_Induced_Animations>
-		<Presence_Range>150.0</Presence_Range>
 
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>36</AI_Combat_Power>
-
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
 
 		<Starting_Spawned_Units_Tech_0>Clonetrooper_Phase_Two_Company, 1</Starting_Spawned_Units_Tech_0>
 
@@ -6465,23 +6379,15 @@
 		
 		<Ranking_In_Category> 9 </Ranking_In_Category>
 		
-		<Affiliation>Empire</Affiliation>
 		<CategoryMask> VehicleHero | AntiInfantry | Clone </CategoryMask>
 		<Property_Flags> CanContainGarrison | GoodInfantryCrusher| DoKite | GTSImmune </Property_Flags>
 
 		<LandBehavior> SPAWN_SQUADRON, SURFACE_FX, TREAD_SCROLL, WALK_LOCOMOTOR, IDLE, TARGETING, TURRET, WEAPON, POWERED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, TELEKINESIS_TARGET, STUNNABLE, WIND_DISTURBANCE, SURFACE_FX, ABILITY_COUNTDOWN, AFFECTED_BY_SHIELD, GARRISON_VEHICLE, DAMAGE_TRACKING</LandBehavior>
 
-		<SFXEvent_Select></SFXEvent_Select>
-		<SFXEvent_Move></SFXEvent_Move>
-		<SFXEvent_Fleet_Move></SFXEvent_Fleet_Move>
-		<SFXEvent_Attack></SFXEvent_Attack>
-		<SFXEvent_Guard></SFXEvent_Guard>
 		<SFXEvent_Announce></SFXEvent_Announce>
 		<SFXEvent_Group_Move></SFXEvent_Group_Move>
 		<SFXEvent_Group_Attack></SFXEvent_Group_Attack>
-		<Death_SFXEvent_Start_Die>  </Death_SFXEvent_Start_Die>
 
-		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 		<Attach_To_Flagship_During_Space_Battle>Yes</Attach_To_Flagship_During_Space_Battle>
@@ -6637,18 +6543,10 @@
 
 		<Tactical_Health>135</Tactical_Health>
 
-		<Max_Speed>1.0</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
-		<OverrideAcceleration> 1.0 </OverrideAcceleration>
-		<OverrideDeceleration> 1.0 </OverrideDeceleration>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
-
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
 
 		<Land_FOW_Reveal_Range>450.0</Land_FOW_Reveal_Range>
-		<Targeting_Max_Attack_Distance>300.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>HP_Hero_Clone_Rifle</HardPoints>
 
@@ -6674,8 +6572,6 @@
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>37</AI_Combat_Power>
-
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
 
 		<Starting_Spawned_Units_Tech_0>Clonetrooper_Phase_One_Company, 1</Starting_Spawned_Units_Tech_0>
 
@@ -6893,18 +6789,10 @@
 
 		<Tactical_Health>135</Tactical_Health>
 
-		<Max_Speed>1.0</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
-		<OverrideAcceleration> 1.0 </OverrideAcceleration>
-		<OverrideDeceleration> 1.0 </OverrideDeceleration>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
-
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
 
 		<Land_FOW_Reveal_Range>450.0</Land_FOW_Reveal_Range>
-		<Targeting_Max_Attack_Distance>300.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>HP_Hero_Clone_Rifle</HardPoints>
 
@@ -6930,8 +6818,6 @@
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>37</AI_Combat_Power>
-
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
 
 		<Starting_Spawned_Units_Tech_0>Clonetrooper_Phase_One_Squad, 4</Starting_Spawned_Units_Tech_0>
 
@@ -7126,13 +7012,12 @@
 
 	<DummyStructure Name="Extra_Commando_Slot">
 		<Variant_Of_Existing_Type>Template_Research_Dummy</Variant_Of_Existing_Type>
-		<GUI_Row> 1 </GUI_Row>
-
+		
 		<Population_Value>0</Population_Value>
 		<Build_Cost_Credits>2000</Build_Cost_Credits>
 		<Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
 		<Build_Time_Seconds>50</Build_Time_Seconds>
-		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+		
 		<AI_Combat_Power>10000</AI_Combat_Power>
 
 		<Text_ID>TEXT_HERO_OPEN_REPUBLIC_COMMANDO</Text_ID>
@@ -7145,7 +7030,6 @@
 		<Encyclopedia_Text> 
 		TEXT_TOOLTIP_OPEN_REPUBLIC_COMMANDO
 		</Encyclopedia_Text>
-		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_STORYEVENT</Encyclopedia_Unit_Class>
 
 		<Required_Special_Structures>AI_Category_Dummy | Story_Category_Dummy</Required_Special_Structures>
 	
@@ -7153,7 +7037,6 @@
 	
 	<DummyStructure Name="View_Commandos">
 		<Variant_Of_Existing_Type>Template_Research_Dummy</Variant_Of_Existing_Type>
-		<GUI_Row> 1 </GUI_Row>
 
 		<Population_Value>0</Population_Value>
 		<Build_Cost_Credits>1</Build_Cost_Credits>
@@ -7175,19 +7058,15 @@
 		<Encyclopedia_Text> 
 		TEXT_TOOLTIP_VIEW_NR_ADMIRAL
 		</Encyclopedia_Text>
-		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_STORYEVENT</Encyclopedia_Unit_Class>
 
 		<Required_Special_Structures>AI_Category_Dummy | Story_Category_Dummy</Required_Special_Structures>
 	</DummyStructure>
 	
 	<DummyStructure Name="Random_Commando_Assign">
 		<Variant_Of_Existing_Type>Template_Assign</Variant_Of_Existing_Type>
-		<GUI_Row> 0 </GUI_Row>
 
 		<Text_ID>TEXT_UNIT_RANDOM_ADMIRAL</Text_ID>
 		<Icon_Name>I_BUTTON_UNKNOWN.tga</Icon_Name>
-
-		<CategoryMask>Upgrade</CategoryMask>
 
 		<Encyclopedia_Text> 
 		TEXT_TOOLTIP_ASSIGN_RANDOM_COMMANDO
@@ -7231,18 +7110,8 @@
 
 		<Tactical_Health>205</Tactical_Health>
 
-		<Max_Speed>1.0</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
-		<OverrideAcceleration> 1.0 </OverrideAcceleration>
-		<OverrideDeceleration> 1.0 </OverrideDeceleration>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
-
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
-
-		<Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
-		<Targeting_Max_Attack_Distance>300.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>HP_Hero_Westar_M5, HP_Hero_Underbarrel_Grenade</HardPoints>
 
@@ -7268,9 +7137,6 @@
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>49</AI_Combat_Power>
-
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
-
 
 		<Unit_Abilities_Data SubObjectList="Yes">
 			<Unit_Ability>
@@ -7421,17 +7287,11 @@
 		<Tactical_Health>215</Tactical_Health>
 
 		<Max_Speed>1.2</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
 		<OverrideAcceleration> 1.2 </OverrideAcceleration>
 		<OverrideDeceleration> 1.2 </OverrideDeceleration>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
 
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
-
-		<Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
-		<Targeting_Max_Attack_Distance>300.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>HP_Hero_Westar_M5, HP_Hero_Underbarrel_Grenade</HardPoints>
 
@@ -7457,9 +7317,6 @@
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>50</AI_Combat_Power>
-
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
-
 
 		<Always_Spawn_In_Orbit>Yes</Always_Spawn_In_Orbit>
 
@@ -7708,17 +7565,13 @@
 		<Tactical_Health>190</Tactical_Health>
 
 		<Max_Speed>1.1</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
 		<OverrideAcceleration> 1.1 </OverrideAcceleration>
 		<OverrideDeceleration> 1.1 </OverrideDeceleration>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
-
-		<Scale_Factor>1.1</Scale_Factor>
+		
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
 
 		<Land_FOW_Reveal_Range>450.0</Land_FOW_Reveal_Range>
-		<Targeting_Max_Attack_Distance>300.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>HP_Hero_Clone_Rifle_ARC, HP_Hero_Underbarrel_Missile, HP_Hero_Wrist_Rocket</HardPoints>
 
@@ -7739,10 +7592,7 @@
 
 		<AI_Combat_Power>53</AI_Combat_Power>
 
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
-
 		<Starting_Spawned_Units_Tech_0>Fordo_LAAT, 1</Starting_Spawned_Units_Tech_0>
-		<Spawned_Squadron_Delay_Seconds>0</Spawned_Squadron_Delay_Seconds>
 		
 		
 		<Unit_Abilities_Data SubObjectList="Yes">
@@ -7902,17 +7752,13 @@
 		<Tactical_Health>210</Tactical_Health>
 
 		<Max_Speed>1.2</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
 		<OverrideAcceleration> 1.2 </OverrideAcceleration>
 		<OverrideDeceleration> 1.2 </OverrideDeceleration>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
-
-		<Scale_Factor>1.1</Scale_Factor>
+		
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
 
 		<Land_FOW_Reveal_Range>450.0</Land_FOW_Reveal_Range>
-		<Targeting_Max_Attack_Distance>300.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>HP_Hero_Clone_Rifle_ARC, HP_Hero_Underbarrel_Missile, HP_Hero_Wrist_Rocket</HardPoints>
 
@@ -7933,11 +7779,7 @@
 
 		<AI_Combat_Power>56</AI_Combat_Power>
 
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
-
 		<Starting_Spawned_Units_Tech_0>Fordo_LAAT, 1</Starting_Spawned_Units_Tech_0>
-		<Spawned_Squadron_Delay_Seconds>0</Spawned_Squadron_Delay_Seconds>
-		
 
 		<Always_Spawn_In_Orbit>Yes</Always_Spawn_In_Orbit>
 
@@ -8246,18 +8088,8 @@
 		<Shield_Points>50</Shield_Points>
 		<Shield_Refresh_Rate>5</Shield_Refresh_Rate>
 
-		<Max_Speed>1.0</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
-		<OverrideAcceleration> 1.0 </OverrideAcceleration>
-		<OverrideDeceleration> 1.0 </OverrideDeceleration>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
-
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
-
-		<Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
-		<Targeting_Max_Attack_Distance>300.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>HP_Hero_Republic_Commando_Blaster, HP_Hero_Republic_Commando_Grenade</HardPoints>
 
@@ -8279,14 +8111,9 @@
 
 		<Death_Clone>Damage_Normal, Boss_Death_Clone</Death_Clone>
 
-		<Play_SFXEvent_On_Sighting>True</Play_SFXEvent_On_Sighting>
-
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>40</AI_Combat_Power>
-
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
-
 
 		<Unit_Abilities_Data SubObjectList="Yes">
 			<Unit_Ability>
@@ -8429,19 +8256,11 @@
 		<Shield_Points>50</Shield_Points>
 		<Shield_Refresh_Rate>5</Shield_Refresh_Rate>
 
-		<Max_Speed>1.0</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
-		<OverrideAcceleration> 1.0 </OverrideAcceleration>
-		<OverrideDeceleration> 1.0 </OverrideDeceleration>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
-
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
 		<Property_Flags>HealsVehicles | HealsDroids</Property_Flags>
 
 		<Land_FOW_Reveal_Range>450.0</Land_FOW_Reveal_Range>
-		<Targeting_Max_Attack_Distance>300.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>HP_Hero_Republic_Commando_Blaster, HP_Hero_Republic_Commando_Grenade</HardPoints>
 		
@@ -8464,14 +8283,10 @@
 		<SFXEvent_Health_Critical_Warning> Unit_Delta_Fixer_Critical_Health </SFXEvent_Health_Critical_Warning>
 
 		<Death_Clone>Damage_Normal, Fixer_Death_Clone</Death_Clone>
-
-		<Play_SFXEvent_On_Sighting>True</Play_SFXEvent_On_Sighting>
 		
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>40</AI_Combat_Power>
-
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
 
 
 		<Unit_Abilities_Data SubObjectList="Yes">
@@ -8575,13 +8390,6 @@
 		<Shield_Points>50</Shield_Points>
 		<Shield_Refresh_Rate>5</Shield_Refresh_Rate>
 
-		<Max_Speed>1.0</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
-		<OverrideAcceleration> 1.0 </OverrideAcceleration>
-		<OverrideDeceleration> 1.0 </OverrideDeceleration>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
-
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
 
@@ -8606,14 +8414,10 @@
 		<Death_SFXEvent_Start_Die> Unit_Delta_Sev_Death </Death_SFXEvent_Start_Die>
 
 		<Death_Clone>Damage_Normal, Sev_Death_Clone</Death_Clone>
-
-		<Play_SFXEvent_On_Sighting>True</Play_SFXEvent_On_Sighting>
 		
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>52</AI_Combat_Power>
-
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
 
 
 		<Unit_Abilities_Data SubObjectList="Yes">
@@ -8717,15 +8521,9 @@
 		<Shield_Points>50</Shield_Points>
 		<Shield_Refresh_Rate>5</Shield_Refresh_Rate>
 
-		<Max_Speed>1.0</Max_Speed>
-		<OverrideAcceleration> 1.0 </OverrideAcceleration>
-		<OverrideDeceleration> 1.0 </OverrideDeceleration>
-
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
 
-		<Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
 		<Targeting_Max_Attack_Distance>275.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>HP_Hero_Republic_Commando_Blaster, HP_Hero_Republic_Commando_Grenade</HardPoints>
@@ -8758,8 +8556,6 @@
 		<Death_SFXEvent_Start_Die>  </Death_SFXEvent_Start_Die>
 
 		<Death_Clone>Damage_Normal, Scorch_Death_Clone</Death_Clone>
-
-		<Play_SFXEvent_On_Sighting>True</Play_SFXEvent_On_Sighting>
 		
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
@@ -9019,15 +8815,9 @@
 		<Shield_Refresh_Rate>5</Shield_Refresh_Rate>
 
 		<Max_Speed>1.3</Max_Speed>
-		<OverrideAcceleration> 1.0 </OverrideAcceleration>
-		<OverrideDeceleration> 1.0 </OverrideDeceleration>
 
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
-
-		<Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
-		<Targeting_Max_Attack_Distance>300.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>HP_Hero_Republic_Commando_Blaster, HP_Hero_Republic_Commando_Grenade</HardPoints>
 
@@ -9055,14 +8845,9 @@
 		<SFXEvent_Group_Move> Unit_Delta_Boss_Asst_Move </SFXEvent_Group_Move>
 		<SFXEvent_Group_Attack> Unit_Delta_Boss_Asst_Attack </SFXEvent_Group_Attack>
 
-		<Play_SFXEvent_On_Sighting>True</Play_SFXEvent_On_Sighting>
-
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>45</AI_Combat_Power>
-
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
-
 
 		<Unit_Abilities_Data SubObjectList="Yes">
 			<Unit_Ability>
@@ -9234,15 +9019,9 @@
 		<Shield_Refresh_Rate>5</Shield_Refresh_Rate>
 
 		<Max_Speed>1.3</Max_Speed>
-		<OverrideAcceleration> 1.0 </OverrideAcceleration>
-		<OverrideDeceleration> 1.0 </OverrideDeceleration>
 
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
-
-		<Land_FOW_Reveal_Range>400.0</Land_FOW_Reveal_Range>
-		<Targeting_Max_Attack_Distance>300.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>HP_Hero_Republic_Commando_Grenade_Launcher</HardPoints>
 
@@ -9269,14 +9048,9 @@
 		<SFXEvent_Health_Low_Warning> Unit_Delta_Scorch_Low_Health </SFXEvent_Health_Low_Warning>
 		<SFXEvent_Health_Critical_Warning> Unit_Delta_Scorch_Critical_Health </SFXEvent_Health_Critical_Warning>
 
-		<Play_SFXEvent_On_Sighting>True</Play_SFXEvent_On_Sighting>
-
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>50</AI_Combat_Power>
-
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
-
 
 		<!-- 6 ai mines per 4 ability squad company on darman -->
 		<Unit_Abilities_Data SubObjectList="Yes">
@@ -9838,13 +9612,9 @@
 		<SFXEvent_Health_Critical_Warning>Unit_Health_Critical_Alpha_17</SFXEvent_Health_Critical_Warning>
 		<Death_SFXEvent_Start_Die>Unit_Arc_Trooper_Death</Death_SFXEvent_Start_Die>
 
-		<Play_SFXEvent_On_Sighting>True</Play_SFXEvent_On_Sighting>
-
 		<Highlight_Blob_Material_Name>Highlight_Republic_Hero</Highlight_Blob_Material_Name>
 
 		<AI_Combat_Power>41</AI_Combat_Power>
-
-		<Targeting_Priority_Set>AntiInfantry</Targeting_Priority_Set>
 
 		<Starting_Spawned_Units_Tech_0>Clone_Commando_Rework_Company, 2</Starting_Spawned_Units_Tech_0>
 
@@ -11016,12 +10786,9 @@
 		<Tactical_Health>200</Tactical_Health>
 
 		<Max_Speed>1.3</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
 		<OverrideAcceleration> 1.3 </OverrideAcceleration>
 		<OverrideDeceleration> 1.3 </OverrideDeceleration>
-		<Mouse_Collide_Override_Sphere_Radius> 10.0 </Mouse_Collide_Override_Sphere_Radius>
 
-		<Scale_Factor>1.1</Scale_Factor>
 		<Affiliation>Empire</Affiliation>
 		<CategoryMask>Organic | InfantryHero | AntiInfantry | Clone</CategoryMask>
 
@@ -11512,12 +11279,8 @@
 		<Tactical_Health>210</Tactical_Health>
 
 		<Max_Speed>1.3</Max_Speed>
-		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
 		<OverrideAcceleration> 1.3 </OverrideAcceleration>
 		<OverrideDeceleration> 1.3 </OverrideDeceleration>
-		
-		<Land_FOW_Reveal_Range>450.0</Land_FOW_Reveal_Range>
-		<Targeting_Max_Attack_Distance>400.0</Targeting_Max_Attack_Distance>
 
 		<AI_Combat_Power>42</AI_Combat_Power>
 
