@@ -15,11 +15,20 @@
 
 * New Units
 
+- AT-TE Cannoneer
+- Clone Shadow Trooper
+- Geonosian Dreadnaught
+- Shadow LAAT
+
 
 * New Heroes
 
+- Ponds (pre legion)
+- 
 
 * New Mechanics
+
+- 
 
 
 * Mechanic Changes
