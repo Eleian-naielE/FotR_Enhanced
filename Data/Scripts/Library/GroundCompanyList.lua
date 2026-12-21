@@ -163,5 +163,5 @@ return {
 ["GROUNDWAR_HUTT_GW_AAQ_DUMMY_2"] = true,
 
 -- FotR_Enhanced ; Ground IA
-["INSTANTACTION_MARKER_TARGET_GROUND"] = true,
+["INSTANTACTION_LAND_MARKER_TARGET"] = true,
 }
