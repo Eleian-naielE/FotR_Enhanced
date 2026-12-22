@@ -544,7 +544,7 @@
 	<!-- FotR_Enhanced ; Land -->
 	
 	
-	<UniqueUnit Name="InstantAction_Land_Marker_Target">
+	<Dummy_Structure Name="InstantAction_Land_Marker_Target">
 		<Variant_Of_Existing_Type>Cheat_Ground_Unit</Variant_Of_Existing_Type>
 		<Affiliation>Empire, Rebel, Hutt_Cartels</Affiliation>
 		
@@ -619,7 +619,7 @@
 		<Unit_Abilities_Data SubObjectList="No">
 			None
 		</Unit_Abilities_Data>
-	</UniqueUnit>
+	</Dummy_Structure>
 
 	<Dummy_Structure Name="Instantaction_Land_Marker_Empire">
 		<Variant_Of_Existing_Type>InstantAction_Land_Marker_Target</Variant_Of_Existing_Type>

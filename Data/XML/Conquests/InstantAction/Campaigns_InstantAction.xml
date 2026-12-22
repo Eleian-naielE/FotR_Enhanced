@@ -172,7 +172,7 @@
 		<Max_Tech_Level> Rebel, 4 </Max_Tech_Level>
 	</Campaign>
 
-	<!-- FotR_Enhanced ; Ground Version -->
+	<!-- FotR_Enhanced ; Land Version -->
 
 	<Campaign Name="Campaign_InstantAction_Land_Empire">
 		<Campaign_Set> Campaign_Set_InstantAction_Land </Campaign_Set>
@@ -198,7 +198,7 @@
 		<Starting_Active_Player> Empire </Starting_Active_Player>
 
 		<Story_Name>
-			Empire, Conquests\InstantAction\Story_Plots_InstantAction_Ground_Galactic.xml
+			Empire, Conquests\InstantAction\Story_Plots_InstantAction_Land_Galactic.xml
 		</Story_Name>
 
 		<AI_Player_Control>Banking_Clan, AI_Player_UnderworldStoryOpponent</AI_Player_Control>
