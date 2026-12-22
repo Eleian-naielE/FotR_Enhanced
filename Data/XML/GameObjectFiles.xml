@@ -122,6 +122,9 @@
 	<File>Units\InfluenceRewards.xml</File>
 	<File>Units\InstantAction_Bases.xml</File>
 	<File>Units\InstantAction_Units.xml</File>
+	<!-- FotR_Enhanced -->
+	<File>Units\InstantAction_Land_Units.xml</File>
+	<!-- FotR_Enhanced -->
 	<File>Units\LandBombingRunUnits_FotR.xml</File>
 	<File>Units\TransportUnits_FotR.xml</File>
 	<File>Units\UpgradeDummies.xml</File>

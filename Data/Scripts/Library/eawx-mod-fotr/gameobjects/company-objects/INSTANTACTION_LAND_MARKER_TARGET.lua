@@ -1,6 +1,6 @@
 return {
 	Spawn_Units = {
-		["CHEAT_GROUND_UNIT"] = {
+		["INSTANTACTION_LAND_MARKER_REBEL"] = {
 			DEFAULT = {Initial = 1, Reserve = 0},
 		},
 	},
