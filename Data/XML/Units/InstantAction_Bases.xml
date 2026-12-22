@@ -544,7 +544,7 @@
 	<!-- FotR_Enhanced ; Land -->
 	
 	
-	<Dummy_Structure Name="InstantAction_Land_Marker_Target">
+	<DummyStructure Name="InstantAction_Land_Marker_Target">
 		<Variant_Of_Existing_Type>Cheat_Ground_Unit</Variant_Of_Existing_Type>
 		<Affiliation>Empire, Rebel, Hutt_Cartels</Affiliation>
 		
@@ -619,9 +619,9 @@
 		<Unit_Abilities_Data SubObjectList="No">
 			None
 		</Unit_Abilities_Data>
-	</Dummy_Structure>
+	</DummyStructure>
 
-	<Dummy_Structure Name="Instantaction_Land_Marker_Empire">
+	<DummyStructure Name="Instantaction_Land_Marker_Empire">
 		<Variant_Of_Existing_Type>InstantAction_Land_Marker_Target</Variant_Of_Existing_Type>
 		
 		<Tactical_Buildable_Objects_Campaign>
@@ -632,13 +632,13 @@
 			Rebel,
 				
 		</Tactical_Buildable_Objects_Campaign>
-	</Dummy_Structure>
+	</DummyStructure>
 
-	<Dummy_Structure Name="InstantAction_Land_Marker_Empire2">
+	<DummyStructure Name="InstantAction_Land_Marker_Empire2">
 		<Variant_Of_Existing_Type>InstantAction_Land_Marker_Target</Variant_Of_Existing_Type>
-	</Dummy_Structure>
+	</DummyStructure>
 
-	<Dummy_Structure Name="InstantAction_Land_Marker_Rebel">
+	<DummyStructure Name="InstantAction_Land_Marker_Rebel">
 		<Variant_Of_Existing_Type>InstantAction_Land_Marker_Target</Variant_Of_Existing_Type>
 		
 		<Tactical_Buildable_Objects_Campaign>
@@ -649,14 +649,14 @@
 			Rebel,
 				IA_B1_Droid_Company,
 		</Tactical_Buildable_Objects_Campaign>
-	</Dummy_Structure>
+	</DummyStructure>
 
-	<Dummy_Structure Name="InstantAction_Land_Marker_Rebel2">
+	<DummyStructure Name="InstantAction_Land_Marker_Rebel2">
 		<Variant_Of_Existing_Type>InstantAction_Land_Marker_Target</Variant_Of_Existing_Type>
-	</Dummy_Structure>
+	</DummyStructure>
 
-	<Dummy_Structure Name="InstantAction_Land_Marker_Hutts">
+	<DummyStructure Name="InstantAction_Land_Marker_Hutts">
 		<Variant_Of_Existing_Type>InstantAction_Land_Marker_Target</Variant_Of_Existing_Type>
-	</Dummy_Structure>
+	</DummyStructure>
 
 </Dummy_Structures>
