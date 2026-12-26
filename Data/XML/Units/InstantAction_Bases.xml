@@ -644,10 +644,22 @@
 		<Tactical_Buildable_Objects_Campaign>
 			Empire,
 				IA_B1_Droid_Company,
+				IA_B2_Droid_Company,
+				IA_BX_Commando_Company,
+				IA_CIS_STAP_Company,
+				IA_Crab_Droid_Company,
 			Hutt_Cartels,
 				IA_B1_Droid_Company,
+				IA_B2_Droid_Company,
+				IA_BX_Commando_Company,
+				IA_CIS_STAP_Company,
+				IA_Crab_Droid_Company,
 			Rebel,
 				IA_B1_Droid_Company,
+				IA_B2_Droid_Company,
+				IA_BX_Commando_Company,
+				IA_CIS_STAP_Company,
+				IA_Crab_Droid_Company,
 		</Tactical_Buildable_Objects_Campaign>
 	</DummyStructure>
 

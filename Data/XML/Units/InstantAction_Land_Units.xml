@@ -13,14 +13,15 @@
 
 		<Show_In_Sidebar_While_Building> No </Show_In_Sidebar_While_Building>
 		<Show_In_Sidebar_When_Complete> No </Show_In_Sidebar_When_Complete>
-		<Icon_Name>.tga</Icon_Name>
-
+		
+		<Text_ID></Text_ID>
 		<Encyclopedia_Text>
 		
 		</Encyclopedia_Text>
-		<Encyclopedia_Unit_Class></Encyclopedia_Unit_Class>
-		<Text_ID></Text_ID>
+		<Icon_Name>.tga</Icon_Name>
 
+		<Encyclopedia_Unit_Class></Encyclopedia_Unit_Class>
+		
 		<SFXEvent_Build_Started>RHD_Upgrade_Progress</SFXEvent_Build_Started>
 		<SFXEvent_Build_Cancelled>RHD_Upgrade_Canceled</SFXEvent_Build_Cancelled>
 		<SFXEvent_Build_Complete>RHD_Upgrade_Complete</SFXEvent_Build_Complete>
@@ -29,6 +30,8 @@
 		<Lua_Script>Add_InstantActionUnit_</Lua_Script>
 	</UpgradeObject>
     -->
+
+	<!-- CIS Buildable Units -->
     <UpgradeObject Name="IA_B1_Droid_Company">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>Empire, Rebel, Hutt_Cartels</Affiliation>
@@ -41,8 +44,8 @@
 
 		<Show_In_Sidebar_While_Building> No </Show_In_Sidebar_While_Building>
 		<Show_In_Sidebar_When_Complete> No </Show_In_Sidebar_When_Complete>
-		<Icon_Name>i_button_b1.tga</Icon_Name>
-
+		
+		<Text_ID>TEXT_UNIT_BATTLE_DROID_PLATOON</Text_ID>
 		<Encyclopedia_Text>
 		TEXT_TOOLTIP_BATTLEDROID
 		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
@@ -54,8 +57,9 @@
 		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
 		TEXT_TOOLTIP_CAPABILITY_INFANTRY_CAPTURE
 		</Encyclopedia_Text>
+		<Icon_Name>i_button_b1.tga</Icon_Name>
+
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_OFFENSE</Encyclopedia_Unit_Class>
-		<Text_ID>TEXT_UNIT_BATTLE_DROID_PLATOON</Text_ID>
 
 		<SFXEvent_Build_Started>RHD_Upgrade_Progress</SFXEvent_Build_Started>
 		<SFXEvent_Build_Cancelled>RHD_Upgrade_Canceled</SFXEvent_Build_Cancelled>
@@ -64,4 +68,303 @@
 		<CategoryMask>Wall</CategoryMask>
 		<Lua_Script>Add_InstantActionUnit_Rebel</Lua_Script>
 	</UpgradeObject>
+    
+	<UpgradeObject Name="IA_B2_Droid_Company">
+		<Behavior>DUMMY_UPGRADE</Behavior>
+		<Affiliation>Empire, Rebel, Hutt_Cartels</Affiliation>
+		<Tactical_Build_Cost_Multiplayer> 1800 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>1</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 3 </Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites></Tactical_Build_Prerequisites>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Build_Limit_Current_For_All_Allies>-1</Build_Limit_Current_For_All_Allies>
+
+		<Show_In_Sidebar_While_Building> No </Show_In_Sidebar_While_Building>
+		<Show_In_Sidebar_When_Complete> No </Show_In_Sidebar_When_Complete>
+		
+
+		<Text_ID>TEXT_UNIT_B2_BATTLE_DROID_COMPANY</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_B2_BATTLEDROID
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_B2_BATTLEDROID_COMPANY
+		TEXT_TOOLTIP_B2_BATTLEDROID_SQUAD
+		TEXT_TOOLTIP_B2_BATTLEDROID_HEALTH
+		TEXT_TOOLTIP_B2_BATTLEDROID_MOVE 
+		TEXT_TOOLTIP_B2_BATTLEDROID_COMPANY_WEAP1
+		TEXT_TOOLTIP_B2_BATTLEDROID_COMPANY_WEAP2
+		TEXT_TOOLTIP_B2_BATTLEDROID_COMPANY_WEAP3
+		TEXT_TOOLTIP_B2_BATTLEDROID_COMPANY_WEAP4
+		TEXT_TOOLTIP_B2_BATTLEDROID_COMPANY_WEAP5
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_INFANTRY_CAPTURE
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_b2.tga</Icon_Name>
+
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_OFFENSE</Encyclopedia_Unit_Class>
+		
+		<SFXEvent_Build_Started>RHD_Upgrade_Progress</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Upgrade_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Upgrade_Complete</SFXEvent_Build_Complete>
+
+		<CategoryMask>Wall</CategoryMask>
+		<Lua_Script>Add_InstantActionUnit_Rebel</Lua_Script>
+	</UpgradeObject>
+	
+	<UpgradeObject Name="IA_BX_Commando_Company">
+		<Behavior>DUMMY_UPGRADE</Behavior>
+		<Affiliation>Empire, Rebel, Hutt_Cartels</Affiliation>
+		<Tactical_Build_Cost_Multiplayer> 1800 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>1</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 3 </Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites></Tactical_Build_Prerequisites>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Build_Limit_Current_For_All_Allies>-1</Build_Limit_Current_For_All_Allies>
+
+		<Show_In_Sidebar_While_Building> No </Show_In_Sidebar_While_Building>
+		<Show_In_Sidebar_When_Complete> No </Show_In_Sidebar_When_Complete>
+		
+		<Text_ID>TEXT_BX_COMMANDO_COMPANY</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_BX_COMMANDO
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
+		TEXT_TOOLTIP_BX_COMMANDO_COMPANY
+		TEXT_TOOLTIP_BX_COMMANDO_SQUAD
+		TEXT_TOOLTIP_BX_COMMANDO_HEALTH 
+		TEXT_TOOLTIP_BX_COMMANDO_MOVE 
+		TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP1
+		TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP2
+		TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP3
+		TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP4
+		TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP5
+		TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP6
+		TEXT_TOOLTIP_BX_COMMANDO_COMPANY_WEAP7
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_INFANTRY_CAPTURE
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_bx_commando.tga</Icon_Name>
+		
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_OFFENSE</Encyclopedia_Unit_Class>
+
+		<SFXEvent_Build_Started>RHD_Upgrade_Progress</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Upgrade_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Upgrade_Complete</SFXEvent_Build_Complete>
+
+		<CategoryMask>Wall</CategoryMask>
+		<Lua_Script>Add_InstantActionUnit_Rebel</Lua_Script>
+	</UpgradeObject>
+	
+	<UpgradeObject Name="IA_CIS_STAP_Company">
+		<Behavior>DUMMY_UPGRADE</Behavior>
+		<Affiliation>Empire, Rebel, Hutt_Cartels</Affiliation>
+		<Tactical_Build_Cost_Multiplayer> 1800 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>1</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 3 </Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites></Tactical_Build_Prerequisites>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Build_Limit_Current_For_All_Allies>-1</Build_Limit_Current_For_All_Allies>
+
+		<Show_In_Sidebar_While_Building> No </Show_In_Sidebar_While_Building>
+		<Show_In_Sidebar_When_Complete> No </Show_In_Sidebar_When_Complete>
+
+		<Text_ID>TEXT_UNIT_STAP_COMPANY</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_STAP
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_STAP_COMPANY
+		TEXT_TOOLTIP_STAP_HEALTH 
+		TEXT_TOOLTIP_STAP_MOVE 
+		TEXT_TOOLTIP_STAP_WEAP1
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_STAP_CIS.tga</Icon_Name>
+		
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_OFFENSE</Encyclopedia_Unit_Class>
+
+		<SFXEvent_Build_Started>RHD_Upgrade_Progress</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Upgrade_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Upgrade_Complete</SFXEvent_Build_Complete>
+
+		<CategoryMask>Wall</CategoryMask>
+		<Lua_Script>Add_InstantActionUnit_Rebel</Lua_Script>
+	</UpgradeObject>
+	
+	<UpgradeObject Name="IA_Crab_Droid_Company">
+		<Behavior>DUMMY_UPGRADE</Behavior>
+		<Affiliation>Empire, Rebel, Hutt_Cartels</Affiliation>
+		<Tactical_Build_Cost_Multiplayer> 1800 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>1</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 3 </Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites></Tactical_Build_Prerequisites>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Build_Limit_Current_For_All_Allies>-1</Build_Limit_Current_For_All_Allies>
+
+		<Show_In_Sidebar_While_Building> No </Show_In_Sidebar_While_Building>
+		<Show_In_Sidebar_When_Complete> No </Show_In_Sidebar_When_Complete>
+		
+		<Text_ID>TEXT_CRAB_DROID_COMPANY</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_CRABDROID
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK 
+		TEXT_TOOLTIP_CRABDROID_COMPANY
+		TEXT_TOOLTIP_CRABDROID_SQUAD
+		TEXT_TOOLTIP_CRABDROID_HEALTH
+		TEXT_TOOLTIP_CRABDROID_MOVE 
+		TEXT_TOOLTIP_CRABDROID_WEAP1
+		TEXT_TOOLTIP_SEPARATOR_BONUS_BLOCK
+		TEXT_TOOLTIP_BONUS_REFLECTIVE_ARMOR_20
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_INFANTRY_CAPTURE
+		</Encyclopedia_Text>
+		<Icon_Name>i_button_crabdroid.tga</Icon_Name>
+		
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_OFFENSE</Encyclopedia_Unit_Class>
+
+		<SFXEvent_Build_Started>RHD_Upgrade_Progress</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Upgrade_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Upgrade_Complete</SFXEvent_Build_Complete>
+
+		<CategoryMask>Wall</CategoryMask>
+		<Lua_Script>Add_InstantActionUnit_Rebel</Lua_Script>
+	</UpgradeObject>
+
+	<!-- Republic Buildable Units -->
+
+	<UpgradeObject Name="IA_Clonetrooper_Phase_One_Company">
+		<Behavior>DUMMY_UPGRADE</Behavior>
+		<Affiliation>Empire, Rebel, Hutt_Cartels</Affiliation>
+		<Tactical_Build_Cost_Multiplayer> 1800 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>1</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 3 </Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites></Tactical_Build_Prerequisites>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Build_Limit_Current_For_All_Allies>-1</Build_Limit_Current_For_All_Allies>
+
+		<Show_In_Sidebar_While_Building> No </Show_In_Sidebar_While_Building>
+		<Show_In_Sidebar_When_Complete> No </Show_In_Sidebar_When_Complete>
+		
+		<Text_ID>TEXT_UNIT_PHASE_ONE_PLATOON</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_CLONETROOPER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_CLONE_P1_COMPANY
+		TEXT_TOOLTIP_CLONE_P1_SQUAD
+		TEXT_TOOLTIP_CLONE_P1_HEALTH
+		TEXT_TOOLTIP_CLONE_P1_MOVE
+		TEXT_TOOLTIP_CLONE_P1_COMPANY_WEAP1
+		TEXT_TOOLTIP_CLONE_P1_COMPANY_WEAP2
+		TEXT_TOOLTIP_CLONE_P1_COMPANY_WEAP3
+		TEXT_TOOLTIP_CLONE_P1_COMPANY_WEAP4
+		TEXT_TOOLTIP_CLONE_P1_COMPANY_WEAP5
+		TEXT_TOOLTIP_CLONE_P1_COMPANY_WEAP6
+		TEXT_TOOLTIP_CLONE_P1_COMPANY_WEAP7
+		TEXT_TOOLTIP_CLONE_P1_COMPANY_WEAP8
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_LEGIONS
+		TEXT_TOOLTIP_CAPABILITY_INFANTRY_CAPTURE
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_CLONE_P1.tga</Icon_Name>
+
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_OFFENSE</Encyclopedia_Unit_Class>
+
+		<SFXEvent_Build_Started>RHD_Upgrade_Progress</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Upgrade_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Upgrade_Complete</SFXEvent_Build_Complete>
+
+		<CategoryMask>Wall</CategoryMask>
+		<Lua_Script>Add_InstantActionUnit_Empire</Lua_Script>
+	</UpgradeObject>
+	
+	<UpgradeObject Name="IA_Clonetrooper_Phase_Two_Company">
+		<Behavior>DUMMY_UPGRADE</Behavior>
+		<Affiliation>Empire, Rebel, Hutt_Cartels</Affiliation>
+		<Tactical_Build_Cost_Multiplayer> 1800 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>1</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 3 </Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites></Tactical_Build_Prerequisites>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Build_Limit_Current_For_All_Allies>-1</Build_Limit_Current_For_All_Allies>
+
+		<Show_In_Sidebar_While_Building> No </Show_In_Sidebar_While_Building>
+		<Show_In_Sidebar_When_Complete> No </Show_In_Sidebar_When_Complete>
+		
+		<Text_ID>TEXT_UNIT_PHASE_TWO_PLATOON</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_CLONETROOPER_PHASETWO
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_CLONE_P2_COMPANY
+		TEXT_TOOLTIP_CLONE_P2_SQUAD
+		TEXT_TOOLTIP_CLONE_P2_HEALTH
+		TEXT_TOOLTIP_CLONE_P2_MOVE
+		TEXT_TOOLTIP_CLONE_P2_COMPANY_WEAP1
+		TEXT_TOOLTIP_CLONE_P2_COMPANY_WEAP2
+		TEXT_TOOLTIP_CLONE_P2_COMPANY_WEAP3
+		TEXT_TOOLTIP_CLONE_P2_COMPANY_WEAP4
+		TEXT_TOOLTIP_CLONE_P2_COMPANY_WEAP5
+		TEXT_TOOLTIP_CLONE_P2_COMPANY_WEAP6
+		TEXT_TOOLTIP_CLONE_P2_COMPANY_WEAP7
+		TEXT_TOOLTIP_CLONE_P2_COMPANY_WEAP8
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_LEGIONS
+		TEXT_TOOLTIP_CAPABILITY_INFANTRY_CAPTURE 
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_CLONE_P2.tga</Icon_Name>
+
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_OFFENSE</Encyclopedia_Unit_Class>
+
+		<SFXEvent_Build_Started>RHD_Upgrade_Progress</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Upgrade_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Upgrade_Complete</SFXEvent_Build_Complete>
+
+		<CategoryMask>Wall</CategoryMask>
+		<Lua_Script>Add_InstantActionUnit_Empire</Lua_Script>
+	</UpgradeObject>
+	
+	<UpgradeObject Name="IA_ARC_Phase_One_Company">
+		<Behavior>DUMMY_UPGRADE</Behavior>
+		<Affiliation>Empire, Rebel, Hutt_Cartels</Affiliation>
+		<Tactical_Build_Cost_Multiplayer> 1800 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Campaign>1</Tactical_Build_Cost_Campaign>
+		<Tactical_Build_Time_Seconds> 3 </Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites></Tactical_Build_Prerequisites>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Build_Limit_Current_For_All_Allies>-1</Build_Limit_Current_For_All_Allies>
+
+		<Show_In_Sidebar_While_Building> No </Show_In_Sidebar_While_Building>
+		<Show_In_Sidebar_When_Complete> No </Show_In_Sidebar_When_Complete>
+		
+		<Text_ID>TEXT_UNIT_ARC_TROOPER_P1_ALPHA_COMPANY</Text_ID>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_ARC_TROOPER
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_ARC_TROOPER_COMPANY
+		TEXT_TOOLTIP_ARC_TROOPER_SQUAD
+		TEXT_TOOLTIP_ARC_TROOPER_HEALTH
+		TEXT_TOOLTIP_ARC_TROOPER_MOVE
+		TEXT_TOOLTIP_ARC_TROOPER_COMPANY_WEAP1
+		TEXT_TOOLTIP_ARC_TROOPER_COMPANY_WEAP2
+		TEXT_TOOLTIP_ARC_TROOPER_COMPANY_WEAP3
+		TEXT_TOOLTIP_ARC_TROOPER_COMPANY_WEAP4
+		TEXT_TOOLTIP_ARC_TROOPER_COMPANY_WEAP5
+		TEXT_TOOLTIP_ARC_TROOPER_COMPANY_WEAP6
+		TEXT_TOOLTIP_ARC_TROOPER_COMPANY_WEAP7
+		TEXT_TOOLTIP_ARC_TROOPER_COMPANY_WEAP8
+		TEXT_TOOLTIP_ARC_TROOPER_COMPANY_WEAP9
+		TEXT_TOOLTIP_ARC_TROOPER_COMPANY_WEAP10
+		TEXT_TOOLTIP_ARC_TROOPER_COMPANY_WEAP11
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_INFANTRY_CAPTURE
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_CLONE_ARC_P1.tga</Icon_Name>
+
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_OFFENSE</Encyclopedia_Unit_Class>
+
+		<SFXEvent_Build_Started>RHD_Upgrade_Progress</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>RHD_Upgrade_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>RHD_Upgrade_Complete</SFXEvent_Build_Complete>
+
+		<CategoryMask>Wall</CategoryMask>
+		<Lua_Script>Add_InstantActionUnit_Empire</Lua_Script>
+	</UpgradeObject>
+
+
 </UpgradeObjects>
